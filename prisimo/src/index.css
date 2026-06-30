@@ -1,0 +1,10 @@
+@import "./styles/variables.css";
+@import "./styles/global.css";
+
+@import "./styles/Navbar.css";
+@import "./styles/SearchBar.css";
+@import "./styles/ProductCard.css";
+@import "./styles/ProductGrid.css";
+@import "./styles/RecommendationList.css";
+@import "./styles/Home.css";
+@import "./styles/ProductDetails.css";

@@ -1,0 +1,113 @@
+/* Base Navbar Styles */
+.navbar {
+  background-color: #1a1a24; /* Sleek dark slate gray */
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  padding: 0.75rem 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+/* Container to align items and constraint width */
+.navbar-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 20px;
+  gap: 20px;
+}
+
+/* Logo Styling */
+.navbar-logo {
+  text-decoration: none;
+  font-size: 24px;
+  font-weight: 800;
+  color: #ffffff;
+  letter-spacing: -0.5px;
+  white-space: nowrap;
+}
+
+.logo-dot {
+  color: #38bdf8; /* Vibrant light-blue accent dot */
+}
+
+/* Search Bar Wrapper & Elements */
+.navbar-search {
+  display: flex;
+  flex: 1;
+  max-width: 500px;
+  background-color: #2e2e3e;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid #3f3f56;
+}
+
+.search-input {
+  width: 100%;
+  padding: 10px 16px;
+  border: none;
+  background: transparent;
+  color: #ffffff;
+  font-size: 0.9rem;
+  outline: none;
+}
+
+.search-input::placeholder {
+  color: #9ca3af;
+}
+
+.search-btn {
+  background-color: #38bdf8;
+  color: #1a1a24;
+  border: none;
+  padding: 0 18px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.search-btn:hover {
+  background-color: #0ea5e9;
+}
+
+/* Right hand links */
+.navbar-links {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.nav-item {
+  text-decoration: none;
+  color: #9ca3af;
+  font-size: 0.95rem;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.nav-item:hover {
+  color: #ffffff;
+}
+
+.nav-item.active {
+  color: #38bdf8;
+}
+
+/* Cart Badge Styling */
+.cart-icon {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.cart-count {
+  background-color: #ff3e6c;
+  color: white;
+  font-size: 0.75rem;
+  font-weight: bold;
+  padding: 2px 6px;
+  border-radius: 10px;
+}
