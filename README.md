@@ -11,14 +11,7 @@ User interaction-based suggestions (views, clicks, ratings)
 Fast API-based backend integration
 Responsive and modern UI
 Scalable ML pipeline design
-🏗️ Architecture
-Frontend (React + Vite)
-        ↓
-Backend API (Python - Flask/FastAPI)
-        ↓
-ML Recommendation Engine
-        ↓
-Dataset (User + Product Interaction Data)
+
 🧠 Machine Learning Approach
 Collaborative Filtering (User-Item similarity)
 Content-Based Filtering (Item feature similarity)
